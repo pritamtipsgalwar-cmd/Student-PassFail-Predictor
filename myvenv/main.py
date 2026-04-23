@@ -16,4 +16,4 @@ def get_prediction(request: Request, hours: float = Form(...), attendance: float
     return templates.TemplateResponse("index.html", {
         "request": request,
         "result": result
-    })
+    })git status
